@@ -6,3 +6,5 @@ GET http://*.*/api/posts?page=2&limit=10
 # => posts 11-20
 # => Link: <http://*.*/api/posts?page=3&limit=10>; rel="next", <http://*.*/api/posts?page=10&limit=10>; rel="last"
 ```
+
+By default, the results will not be paginated at all. You will still need to use the page parameter even if it is set to `1`.
