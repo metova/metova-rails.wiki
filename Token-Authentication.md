@@ -24,3 +24,12 @@ Make your user model token authenticatable:
 ```ruby
 devise :database_authenticatable, :registerable, ..., :token_authenticatable
 ```
+
+You will also need some fields added to your User model if you don't have them already:
+
+```ruby
+def change
+  add_column :users, :authentication_token, :string
+  add_column :users, :token_expires_at, :datetime
+end
+```
