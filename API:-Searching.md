@@ -24,7 +24,7 @@ GET http://*.*/api/posts?search[query][title]=Hello
 
 ### Fuzzy Searching
 
-To enable fuzzy searching, first enable the `pg_trgm` and `fuzzystrmatch` in a migration:
+To enable fuzzy searching, first enable the `pg_trgm` and `fuzzystrmatch` extensions in a migration:
 
 ```ruby
 class EnablePgExtensions < ActiveRecord::Migration
