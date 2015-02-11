@@ -8,10 +8,10 @@ gem 'metova', require: ['metova/search']
 
 ### Basic Searching
 
-The simplest form of search is an exact search. Without any specific attribute, all `:string` columns are searched:
+The simplest form of search is an exact search. The attributes must include the exact query within it. Without any specific attribute, all `:string` columns are searched:
 
 ```ruby
-GET http://*.*/api/posts?search[query]=Hello
+GET http://*.*/api/posts?search[query]=ello
 # => posts with title matching "Hello" or body matching "Hello"
 ```
 
