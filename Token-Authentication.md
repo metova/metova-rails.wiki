@@ -13,7 +13,7 @@ Add this to `config/initializers/devise.rb`:
 ```ruby
 config.warden do |manager|
   manager.strategies.add(:token_authenticatable, Devise::Strategies::TokenAuthenticatable)
-  manager.default_strategies(scope: :api_user).unshift :token_authenticatable
+  manager.default_strategies(scope: :user).unshift :token_authenticatable
 end
 ```
 
