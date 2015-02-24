@@ -33,3 +33,11 @@ def change
   add_column :users, :token_expires_at, :datetime
 end
 ```
+
+By default, tokens will expire every 14 days. You can change this by overriding `expire_token_in` on your User model.
+
+```ruby
+def expire_token_in
+  20.years
+end
+```
