@@ -17,7 +17,7 @@ config.warden do |manager|
 end
 ```
 
-You may have to change `:api_user` according to your model name.
+You may have to change `:user` according to your model name.
 
 Make your user model token authenticatable:
 
