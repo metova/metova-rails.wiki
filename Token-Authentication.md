@@ -3,7 +3,7 @@ This gem provides a custom Devise authentication strategy that brings back token
 Authenticated routes should be provided both the user's authentication token AND id (this is to prevent timing attacks on the backend). For example:
 
 ```
-Authorization: Token token=7dfb4853ba75193a99199f13c4e5b020aaba63cf, id=test@testerson.com
+Authorization: Token token=7dfb4853ba75193a99199f13c4e5b020aaba63cf, id=123
 ```
 
 ## Rails Setup
