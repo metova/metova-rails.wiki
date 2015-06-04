@@ -1,3 +1,5 @@
+**Let's not use this yet, we need to rethink our versioning strategy.**
+
 Consumers should pass their API version using the `Accept` header:
 
 `Accept: "application/json"; version=X`
