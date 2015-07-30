@@ -1,16 +1,16 @@
 This gem provides a `Metova::Identity` model for managing multiple authentication providers. It also provides three controllers to help with OAuth.
 
-### `Metova::Api::SessionsController`
+#### `Metova::Api::SessionsController`
 
 This controller accepts an `access_token` and (optionally) `token_secret`, then uses them to request the UID from the `provider` parameter. It creates a user if one does not exist with the UID/provider, then returns the User JSON using `respond_with`. 
 
-### Metova::RegistrationsController
+#### `Metova::RegistrationsController`
 
 Overrides Devise' `build_resource` method to build a `Metova::Identity` if information is present in the session. This is needed whenever the callback controller doesn't get enough information to make a valid user (for ex: Twitter not providing email) and needs to request more information from the user.
 
 Use the helper method `has_omniauth_session_data?` in the view to hide/show fields on the new.html template. For example, you may want to hide password fields if the OmniAuth session exists, since an OmniAuth login does not require one.
 
-### Metova::OmniauthCallbacksController
+#### `Metova::OmniauthCallbacksController`
 
 Handles the four OAuth situations:
 
